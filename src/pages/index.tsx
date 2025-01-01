@@ -1,0 +1,16 @@
+import Dashboard from "@/components/Dashboard";
+import { useMetrics } from "@/hooks/useMetrics";
+
+export default function Home() {
+  const { metrics, isLoading } = useMetrics("/api/metrics");
+
+  if (isLoading) return <div className="loading">Loading metrics...</div>;
+
+  return (
+    <main className="main">
+      <h1>Server Metrics</h1>
+      <Dashboard data={metrics?.cpu || []} title="CPU Usage" />
+      <Dashboard data={metrics?.memory || []} title="Memory Usage" />
+    </main>
+  );
+}

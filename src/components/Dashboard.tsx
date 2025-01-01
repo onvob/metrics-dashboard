@@ -1,0 +1,26 @@
+import React from "react";
+import { AreaChart, Area, XAxis, YAxis, Tooltip } from "recharts";
+
+interface MetricPoint {
+  timestamp: string;
+  value: number;
+}
+
+interface DashboardProps {
+  data: MetricPoint[];
+  title: string;
+}
+
+export default function Dashboard({ data, title }: DashboardProps) {
+  return (
+    <div className="dashboard-container">
+      <h2 className="dashboard-title">{title}</h2>
+      <AreaChart width={800} height={300} data={data}>
+        <XAxis dataKey="timestamp" />
+        <YAxis />
+        <Tooltip />
+        <Area type="monotone" dataKey="value" stroke="#4f46e5" fill="#c7d2fe" />
+      </AreaChart>
+    </div>
+  );
+}
