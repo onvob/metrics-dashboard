@@ -24,3 +24,4 @@ export default function Dashboard({ data, title }: DashboardProps) {
     </div>
   );
 }
+      {/* Metric panel - v0.1.0 */}
