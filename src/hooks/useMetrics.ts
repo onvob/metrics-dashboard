@@ -13,3 +13,8 @@ export function useMetrics(endpoint: string) {
     isError: error,
   };
 }
+
+export interface MetricPanelProps {
+  title: string;
+  data: number[];
+}
