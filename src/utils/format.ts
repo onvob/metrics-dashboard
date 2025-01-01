@@ -11,3 +11,7 @@ export function formatUptime(seconds: number): string {
   const hours = Math.floor((seconds % 86400) / 3600);
   return `${days}d ${hours}h`;
 }
+
+export function formatTimestamp(ts: number): string {
+  return new Date(ts).toLocaleString();
+}
