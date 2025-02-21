@@ -48,3 +48,4 @@ export default function Dashboard({ data, title }: DashboardProps) {
       {/* Metric panel - v0.1.42 */}
       {/* Metric panel - v0.1.49 */}
       {/* Metric panel - v0.1.50 */}
+      {/* Metric panel - v0.1.51 */}
