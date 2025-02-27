@@ -119,3 +119,7 @@ export function formatTimestamp(ts: number): string {
 export function formatTimestamp(ts: number): string {
   return new Date(ts).toLocaleString();
 }
+
+export function formatTimestamp(ts: number): string {
+  return new Date(ts).toLocaleString();
+}
