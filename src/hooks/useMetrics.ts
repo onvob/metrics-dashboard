@@ -243,3 +243,8 @@ export interface MetricPanelProps {
   title: string;
   data: number[];
 }
+
+export interface MetricPanelProps {
+  title: string;
+  data: number[];
+}
