@@ -107,3 +107,4 @@ export default function Dashboard({ data, title }: DashboardProps) {
       {/* Metric panel - v0.1.160 */}
       {/* Metric panel - v0.1.161 */}
       {/* Metric panel - v0.1.162 */}
+      {/* Metric panel - v0.1.163 */}
